@@ -1,0 +1,10 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", label="9. Edit task", labelloc=t, fontname="DejaVu Sans", fontsize=18, nodesep=0.25, ranksep=0.32];
+ node [fontname="DejaVu Sans", fontsize=11, shape=box, style="rounded,filled", fillcolor="#edf2f7"];
+ edge [fontname="DejaVu Sans", fontsize=10];
+ actor [label="User",shape=ellipse,fillcolor="#dce8f3"];
+ object [label="Task",shape=folder,fillcolor="#fff3cf"];
+ a [label="1. Select task ID and new details"]; b [label="2. Check session, ownership and incomplete status"]; c [label="3. Validate all new values"]; d [label="4. Replace task details together"];
+ alt [label="Alternative: Missing, completed or invalid task; Login required\nNo data change",fillcolor="#fce8e6"];
+ actor -> a -> b -> c -> d; d -> object [style=dotted,label="work object"]; b -> alt [style=dashed,label="rejected"]; c -> alt [style=dashed,label="alternative"];
+ }

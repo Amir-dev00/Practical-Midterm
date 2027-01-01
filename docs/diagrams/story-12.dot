@@ -1,0 +1,10 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", label="12. Overdue tasks", labelloc=t, fontname="DejaVu Sans", fontsize=18, nodesep=0.25, ranksep=0.32];
+ node [fontname="DejaVu Sans", fontsize=11, shape=box, style="rounded,filled", fillcolor="#edf2f7"];
+ edge [fontname="DejaVu Sans", fontsize=10];
+ actor [label="User",shape=ellipse,fillcolor="#dce8f3"];
+ object [label="Task lists and tasks",shape=folder,fillcolor="#fff3cf"];
+ a [label="1. Request overdue tasks"]; b [label="2. Check session"]; c [label="3. Filter incomplete tasks before today"]; d [label="4. Sort by due date then ID; show list name"];
+ alt [label="Alternative: No overdue tasks: show empty message; Login required\nNo data change",fillcolor="#fce8e6"];
+ actor -> a -> b -> c -> d; d -> object [style=dotted,label="work object"]; b -> alt [style=dashed,label="rejected"]; c -> alt [style=dashed,label="alternative"];
+ }
