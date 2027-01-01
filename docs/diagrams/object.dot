@@ -1,0 +1,4 @@
+digraph G {graph [bgcolor="white",rankdir=TB,nodesep=.35,ranksep=.5]; node [fontname="DejaVu Sans",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=10];
+node [shape=record]; u [label="{alice : User|id = 1\lusername = alice\lpasswordHash = (hash)\l}"]; l [label="{study : TodoList|id = 1\luserId = 1\lname = Study\l}"]; h [label="{home : TodoList|id = 2\luserId = 1\lname = Home\l}"];
+t [label="{task1 : Task|id = 1\llistId = 1\ldone = false\l}"]; d [label="{details : TaskDetails|title = Read chapter 8\lpriority = HIGH\ldueDate = 2030-01-01\l}"];
+u -> l [arrowhead=none]; u -> h [arrowhead=none]; l -> t [arrowhead=none]; t -> d [arrowhead=none]; }
