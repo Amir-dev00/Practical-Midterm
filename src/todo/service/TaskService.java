@@ -8,10 +8,10 @@ import java.util.*;
 public class TaskService {
     private final AuthService auth;
     private final ListService listService;
-    private final MemoryTaskRepository tasks;
+    private final TaskRepository tasks;
     private final Clock clock;
 
-    public TaskService(AuthService auth, ListService listService, MemoryTaskRepository tasks, Clock clock) {
+    public TaskService(AuthService auth, ListService listService, TaskRepository tasks, Clock clock) {
         this.auth = auth;
         this.listService = listService;
         this.tasks = tasks;

@@ -6,10 +6,10 @@ import java.util.List;
 
 public class ListService {
     private final AuthService auth;
-    private final MemoryListRepository lists;
-    private final MemoryTaskRepository tasks;
+    private final ListRepository lists;
+    private final TaskRepository tasks;
 
-    public ListService(AuthService auth, MemoryListRepository lists, MemoryTaskRepository tasks) {
+    public ListService(AuthService auth, ListRepository lists, TaskRepository tasks) {
         this.auth = auth;
         this.lists = lists;
         this.tasks = tasks;
