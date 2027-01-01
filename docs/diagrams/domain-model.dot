@@ -1,0 +1,12 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", nodesep=.4]; node [shape=record,fontname="DejaVu Sans",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=10];
+ User [label="{User «entity»|id: int\lusername: String\lpasswordHash: String\l|id(): int\lusername(): String\lpasswordHash(): String\l}"];
+ List [label="{TodoList «entity»|id: int\luserId: int\lname: String\l|id(): int\luserId(): int\lname(): String\l}"];
+ Task [label="{Task «entity»|id: int\llistId: int\ldetails: TaskDetails\ldone: boolean\l|withDetails(TaskDetails): Task\lwithDone(boolean): Task\l}"];
+ Details [label="{TaskDetails «value object»|title: String\lpriority: Priority\ldueDate: LocalDate\l|title(): String\lpriority(): Priority\ldueDate(): LocalDate\l}"];
+ Priority [label="{Priority «enum»|LOW\lMEDIUM\lHIGH\l}"];
+ User -> List [dir=both,arrowtail=diamond,arrowhead=none,taillabel="1",headlabel="0..*"];
+ List -> Task [dir=both,arrowtail=diamond,arrowhead=none,taillabel="1",headlabel="0..*"];
+ Task -> Details [dir=both,arrowtail=diamond,arrowhead=none,taillabel="1",headlabel="1"];
+ Details -> Priority [arrowhead=none,headlabel="1"];
+}
