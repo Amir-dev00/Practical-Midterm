@@ -1,0 +1,10 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", label="4. Create list", labelloc=t, fontname="DejaVu Sans", fontsize=18, nodesep=0.25, ranksep=0.32];
+ node [fontname="DejaVu Sans", fontsize=11, shape=box, style="rounded,filled", fillcolor="#edf2f7"];
+ edge [fontname="DejaVu Sans", fontsize=10];
+ actor [label="User",shape=ellipse,fillcolor="#dce8f3"];
+ object [label="Task list",shape=folder,fillcolor="#fff3cf"];
+ a [label="1. Enter list name"]; b [label="2. Check session and name length"]; c [label="3. Check own list names"]; d [label="4. Create list"];
+ alt [label="Alternative: Invalid name or duplicate name; Login required\nNo data change",fillcolor="#fce8e6"];
+ actor -> a -> b -> c -> d; d -> object [style=dotted,label="work object"]; b -> alt [style=dashed,label="rejected"]; c -> alt [style=dashed,label="alternative"];
+ }
