@@ -40,7 +40,8 @@ java -cp out todo.Main
 - docs/diagrams: فایل‌های قابل ویرایش DOT/SVG و تصاویر نمودارها
 - docs/repository-contracts.md: قرارداد واسط‌ها
 - docs/initial-tests.txt و docs/final-tests.txt: اجرای آزمون قبل و بعد
-- docs/report.pdf: گزارش
+- docs/report.pdf: گزارش نهایی فارسی (۲۳ صفحه، جلد اصلاح‌شده)
+- docs/report-source.zip: فایل قابل ویرایش گزارش در Document Studio؛ پس از استخراج index.html را با Chrome یا Edge باز کنید.
 
 ## اجرای آزمون
 
@@ -50,4 +51,4 @@ java -cp out todo.BehaviorTest
 java -cp out todo.RepositoryContractTest
 ```
 
-نسخه اولیه با tag به نام initial-v1 مشخص شده است. دستورهای GitHub در docs/github.md قرار دارند.
+نسخه اولیه با tag به نام initial-v1 و نسخه نهایی دارای گزارش اصلاح‌شده با tag به نام final-v3 مشخص شده است. دستورهای GitHub در docs/github.md قرار دارند.
