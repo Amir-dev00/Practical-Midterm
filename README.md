@@ -4,6 +4,8 @@
 
 امیرحسین زمان زاده - 40213418
 
+لینک مخزن: پس از ایجاد مخزن GitHub وارد شود
+
 برنامه با Java 17 یا جدیدتر، بدون کتابخانه خارجی و بدون پایگاه داده اجرا می‌شود. داده‌ها فقط تا پایان اجرای برنامه در حافظه باقی می‌مانند.
 
 ## اجرا
@@ -43,8 +45,9 @@ java -cp out todo.Main
 ## اجرای آزمون
 
 ```bash
-javac -encoding UTF-8 -cp out -d out test/todo/BehaviorTest.java
+javac -encoding UTF-8 -cp out -d out test/todo/BehaviorTest.java test/todo/RepositoryContractTest.java
 java -cp out todo.BehaviorTest
+java -cp out todo.RepositoryContractTest
 ```
 
 نسخه اولیه با tag به نام initial-v1 مشخص شده است. دستورهای GitHub در docs/github.md قرار دارند.
