@@ -1,0 +1,1 @@
+Empty result and data access failure are distinct: PASS
