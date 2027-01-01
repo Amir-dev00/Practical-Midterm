@@ -1,14 +1,14 @@
 package todo.service;
 
 import todo.model.User;
-import todo.repository.MemoryUserRepository;
+import todo.repository.UserRepository;
 
 public class AuthService {
-    private final MemoryUserRepository users;
+    private final UserRepository users;
     private final PasswordHasher hasher;
     private User current;
 
-    public AuthService(MemoryUserRepository users, PasswordHasher hasher) {
+    public AuthService(UserRepository users, PasswordHasher hasher) {
         this.users = users;
         this.hasher = hasher;
     }

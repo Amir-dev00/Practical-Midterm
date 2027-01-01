@@ -1,0 +1,13 @@
+Story 1: PASS
+Story 2: PASS
+Story 3: PASS
+Story 4: PASS
+Story 5: PASS
+Story 6: PASS
+Story 7: PASS
+Story 8: PASS
+Story 9: PASS
+Story 10: PASS
+Story 11: PASS
+Story 12: PASS
+Ownership, login protection and rejected-operation checks: PASS

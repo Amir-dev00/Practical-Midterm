@@ -3,7 +3,7 @@ package todo.repository;
 import todo.model.*;
 import java.util.*;
 
-public class MemoryTaskRepository {
+public class MemoryTaskRepository implements TaskRepository {
     private final Map<Integer, Task> tasks = new LinkedHashMap<>();
     private int nextId = 1;
 
