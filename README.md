@@ -51,4 +51,4 @@ java -cp out todo.BehaviorTest
 java -cp out todo.RepositoryContractTest
 ```
 
-نسخه اولیه با tag به نام initial-v1 و نسخه نهایی دارای گزارش اصلاح‌شده با tag به نام final-v3 مشخص شده است. دستورهای GitHub در docs/github.md قرار دارند.
+نسخه اولیه با tag به نام initial-v1 و نسخه نهایی دارای گزارش اصلاح‌شده با tag به نام final-v3 مشخص شده است. نتایج انتشار و لینک Pull Requestهای واقعی در [docs/github.md](docs/github.md) قرار دارند. نسخه منتشرشده در شاخه main است.
